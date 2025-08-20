@@ -1,0 +1,20 @@
+/* Basic dark mode styles */
+body.dark-mode-enabled {
+    background: #1e1e1e !important;
+    color: #f1f1f1 !important;
+}
+
+body.dark-mode-enabled h1,
+body.dark-mode-enabled h2,
+body.dark-mode-enabled h3,
+body.dark-mode-enabled h4,
+body.dark-mode-enabled h5,
+body.dark-mode-enabled h6,
+body.dark-mode-enabled p,
+body.dark-mode-enabled a {
+    color: #f1f1f1 !important;
+}
+
+body.dark-mode-enabled a {
+    color: #4da6ff !important;
+}
